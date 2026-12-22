@@ -1,0 +1,32 @@
+<section class="da-sheet">
+  <header class="da-header">
+    <img class="da-portrait" src="{{actor.img}}" alt="{{actor.name}}" {{#if editable}}data-edit="img" data-action="editImage"{{/if}}>
+    <div class="da-name">
+      <label for="da-name-{{actor.id}}">{{localize "DESCRIPTIVE_ACTOR.Name"}}</label>
+      <input id="da-name-{{actor.id}}" type="text" name="name" value="{{actor.name}}" {{#unless editable}}disabled{{/unless}}>
+    </div>
+  </header>
+  <div class="da-description">
+    <label>{{localize "DESCRIPTIVE_ACTOR.Description"}}</label>
+    <prose-mirror name="system.description" value="{{system.description}}" {{#if editable}}toggled{{/if}} {{#unless editable}}disabled{{/unless}}>{{{enriched}}}</prose-mirror>
+  </div>
+  {{#if items.length}}
+  <div class="da-items">
+    <label>{{localize "DESCRIPTIVE_ACTOR.Import.Items"}}</label>
+    <ul>
+      {{#each items}}
+      <li>
+        <img src="{{img}}" alt="">
+        <a data-action="openItem" data-item-id="{{id}}">{{name}}</a>
+        {{#if ../editable}}<a class="da-item-delete" data-action="deleteItem" data-item-id="{{id}}" data-tooltip="{{localize 'DESCRIPTIVE_ACTOR.DeleteItem'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/if}}
+  {{#if isGM}}
+  <footer class="da-footer">
+    <button type="button" class="da-convert" data-action="convert"><i class="fa-solid fa-right-left"></i> {{localize "DESCRIPTIVE_ACTOR.Convert"}}</button>
+  </footer>
+  {{/if}}
+</section>

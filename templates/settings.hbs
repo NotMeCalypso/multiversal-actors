@@ -1,0 +1,34 @@
+<section class="da-settings-wrap">
+<p class="hint">{{localize "DESCRIPTIVE_ACTOR.Settings.Hint"}} <strong>{{system}}</strong></p>
+<table class="da-targets">
+  <thead>
+    <tr>
+      <th>{{localize "DESCRIPTIVE_ACTOR.Settings.ActorType"}}</th>
+      <th>{{localize "DESCRIPTIVE_ACTOR.Settings.TargetField"}}</th>
+      <th>{{localize "DESCRIPTIVE_ACTOR.Settings.ImportField"}}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each rows}}
+    <tr>
+      <td>{{label}}</td>
+      <td>
+        <select data-type="{{type}}">
+          <option value="">{{localize "DESCRIPTIVE_ACTOR.Settings.NotSet"}}</option>
+          {{#each options}}<option value="{{path}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+        </select>
+      </td>
+      <td>
+        <select data-import-type="{{type}}">
+          <option value="">{{localize "DESCRIPTIVE_ACTOR.Settings.NotSet"}}</option>
+          {{#each importOptions}}<option value="{{path}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+        </select>
+      </td>
+    </tr>
+    {{/each}}
+  </tbody>
+</table>
+<footer class="form-footer">
+  <button type="submit"><i class="fa-solid fa-floppy-disk"></i> {{localize "DESCRIPTIVE_ACTOR.Settings.Save"}}</button>
+</footer>
+</section>

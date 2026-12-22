@@ -1,0 +1,75 @@
+{
+  "TYPES": {
+    "Actor": {
+      "multiversal-actors.descriptive": "Descriptive"
+    }
+  },
+  "DESCRIPTIVE_ACTOR": {
+    "Name": "Name",
+    "Description": "Description",
+    "SheetLabel": "Descriptive Sheet",
+    "Convert": "Convert to Another Actor Type",
+    "Converted": "Converted",
+    "Dialog": {
+      "Hint": "Choose the actor type to convert this actor into. The description is moved into the field set for that type in the module settings.",
+      "Type": "Actor type",
+      "Convert": "Convert",
+      "Copy": "Create Copy"
+    },
+    "Notify": {
+      "NoTarget": "No target field is set for {type}. Set one in the module settings first.",
+      "NoneConfigured": "No conversion targets are set. Open Multiversal Actors settings and choose a field for at least one actor type."
+    },
+    "Settings": {
+      "Title": "Description Transfer Targets",
+      "MenuName": "Description Transfer Targets",
+      "MenuLabel": "Configure Targets",
+      "MenuHint": "For each actor type, choose which field receives the description when a Descriptive actor is converted.",
+      "Hint": "For each actor type, choose which field receives the description when converting a Descriptive actor, and which field is read by default when importing that type into a Descriptive actor. Actor types of the current system:",
+      "ActorType": "Actor type",
+      "TargetField": "Receives description",
+      "NotSet": "Not set",
+      "Save": "Save",
+      "AutoSyncName": "Save to Library Automatically",
+      "AutoSyncHint": "Save every Descriptive actor to the shared library whenever it is created or edited.",
+      "AutoImportName": "Import From Library on Startup",
+      "AutoImportHint": "When this world loads, create any library actors that are not in it yet.",
+      "ImportField": "Import to Descriptive reads from"
+    },
+    "Library": {
+      "Title": "Descriptive Library",
+      "Open": "Open Library",
+      "MenuHint": "Browse the shared library of Descriptive actors available to every world.",
+      "ImportMissing": "Import All Missing",
+      "SaveAll": "Save All to Library",
+      "Refresh": "Refresh",
+      "Import": "Import",
+      "Update": "Update",
+      "Remove": "Remove from Library",
+      "RemoveConfirm": "Remove this entry from the library? Actors already in worlds are not deleted.",
+      "Empty": "The library is empty. Descriptive actors are saved here automatically.",
+      "Folder": "Stored in your user data folder:",
+      "Imported": "Imported {n} actor(s) from the library.",
+      "Saved": "Saved {n} actor(s) to the library.",
+      "NoUpload": "You do not have permission to upload files, so the Descriptive library cannot be saved.",
+      "State": {
+        "missing": "Not in this world",
+        "newer": "Newer in library",
+        "synced": "In this world"
+      },
+      "ItemsFailed": "Some items of {name} could not be restored in this world. They are still listed in the description."
+    },
+    "Import": {
+      "Menu": "Import to Descriptive Actor",
+      "Title": "Import to Descriptive Actor",
+      "Button": "Import",
+      "Hint": "Create a Descriptive actor from {name} ({type}). The original actor is not changed.",
+      "Field": "Description from field",
+      "NoField": "None (leave empty)",
+      "IncludeItems": "Add items as a bullet list",
+      "Items": "Items",
+      "KeepItems": "Keep items on the Descriptive actor"
+    },
+    "DeleteItem": "Delete item"
+  }
+}

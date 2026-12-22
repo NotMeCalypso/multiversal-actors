@@ -1,0 +1,27 @@
+<section class="da-lib-wrap">
+<div class="da-lib-toolbar">
+  <button type="button" data-action="importMissing"><i class="fa-solid fa-download"></i> {{localize "DESCRIPTIVE_ACTOR.Library.ImportMissing"}}</button>
+  <button type="button" data-action="syncWorld"><i class="fa-solid fa-upload"></i> {{localize "DESCRIPTIVE_ACTOR.Library.SaveAll"}}</button>
+  <button type="button" data-action="refresh"><i class="fa-solid fa-rotate"></i> {{localize "DESCRIPTIVE_ACTOR.Library.Refresh"}}</button>
+</div>
+{{#if entries.length}}
+<ul class="da-lib-list">
+  {{#each entries}}
+  <li class="da-lib-row">
+    <img src="{{img}}" alt="{{name}}">
+    <div class="da-lib-info">
+      <strong>{{name}}</strong> <span class="da-lib-state state-{{state}}">{{stateLabel}}</span>
+      <p>{{excerpt}}</p>
+    </div>
+    <div class="da-lib-actions">
+      {{#if canImport}}<button type="button" data-action="importEntry" data-id="{{id}}"><i class="fa-solid fa-download"></i> {{importLabel}}</button>{{/if}}
+      <button type="button" data-action="removeEntry" data-id="{{id}}" data-tooltip="{{localize 'DESCRIPTIVE_ACTOR.Library.Remove'}}"><i class="fa-solid fa-trash"></i></button>
+    </div>
+  </li>
+  {{/each}}
+</ul>
+{{else}}
+<p class="hint da-lib-empty">{{localize "DESCRIPTIVE_ACTOR.Library.Empty"}}</p>
+{{/if}}
+<p class="hint">{{localize "DESCRIPTIVE_ACTOR.Library.Folder"}} <code>{{folder}}</code></p>
+</section>
